@@ -1,16 +1,28 @@
-## Hi there 👋
+<h1 align="center">👋 Hi, I'm Hari Krishna Mahato</h1>
 
-<!--
-**harikrishnamahato777/harikrishnamahato777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://github.com/harikrishnamahato777">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=650&lines=Cybersecurity+Student;Aspiring+SOC+Analyst+%2F+Security+Engineer;OSINT+%7C+DNS+Recon+%7C+Linux+%7C+Networking;Learning+by+doing+labs+daily+%F0%9F%94%A5" />
+  </a>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://img.shields.io/badge/Role-Cybersecurity%20Student-0A66C2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Focus-SOC%20%7C%20Blue%20Team-1f6feb?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Learning-TryHackMe%20%7C%20Labs-111827?style=for-the-badge" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧑‍💻 About Me
+
+```cpp
+class CyberSecurityStudent {
+public:
+  string name = "Hari Krishna Mahato";
+  vector<string> skills = {"OSINT", "DNS Recon", "Subdomain Enumeration", "Linux", "Networking", "Basic Web Security"};
+  vector<string> tools  = {"TryHackMe", "Nmap", "DNSRecon", "Maltego", "Burp Suite (basic)", "Wireshark (basic)"};
+  string currentFocus   = "SOC fundamentals, log analysis, and hands-on labs";
+  string goal           = "SOC Analyst / Cybersecurity Engineer";
+  string funFact        = "I love turning logs into answers 🔍";
+};
